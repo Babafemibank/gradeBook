@@ -1,0 +1,170 @@
+ @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: "Inter", sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            background-image: linear-gradient(to right bottom, #1173A2, #2D607B, #192635);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+/* #D9E1E5 */
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        section{
+            display: flex;
+            flex-direction: column;
+            /* justify-content: center; */
+            align-items: center;
+            border-radius: 1rem;
+            box-shadow: 1px 1px 10px #192635;
+            color: #EAEFF1;
+            width: 300px;
+            padding: 2.5rem;
+            
+        }
+
+        .fa-graduation-cap {
+            transform: scaleX(-1);
+            font-size: 1.5rem;
+            position: relative;
+            margin-bottom: 1.5rem;
+        }
+
+        .fa-graduation-cap::after {
+            content: "";
+            width: 40px;
+            height: 40px;
+            top: 0;
+            left: 0;
+            background-color: #EAEFF1;
+            opacity: 0.5;
+            border-radius: 50%;
+            z-index: -1;
+            position: absolute;
+            transform: translate(-6px, -8px);
+        }
+
+        .log_in .header {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        .log_in .header h2{
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .log_in .header p {
+            color: #eaeff1b6;
+            font-size: 0.6rem;
+            font-weight: 400;
+        }
+
+        /* label, input, a{
+            display: block;
+        }
+         
+        input{
+            width: 100%;
+        } */
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+         label{
+            color: #eaeff1b6;
+            font-size: 0.8rem;
+            margin-bottom: 0.2rem;
+
+        }
+        input[type="password"],input[type="text"],input[type="submit"] {
+            height: 40px;
+            border-radius: 0.4rem;
+            outline: none;
+            border: none;
+            padding: 2.5px;
+            padding-left: 0.5rem;
+            margin-bottom: 1.5rem;
+            background-color: transparent;
+            box-shadow: 0.11px 0.11px 3px #a4bdca ,-0.11px -0.11px  3px #a4bdca ;
+            color: #EAEFF1;
+        }
+        input::placeholder{
+            color: #a4bdca;
+        }
+        input[type="password"]{
+    position: relative;
+            width: 100%;
+        }
+        .fa{
+            position: absolute;
+           transform: translate(-30px, 10px);
+           cursor: pointer;
+            
+        }
+        .password_div {
+  position: relative;
+}
+.fa {
+  position: absolute;
+  right: 10px;
+  top: 30%;
+  transform: translateY(-30%);
+}
+    input[type="submit"]{
+        background-color: #0EA5E9;
+        cursor: pointer;
+    }
+    .anchor_container{
+        text-align: center;
+    }
+     .anchor_container input{
+        width: 100%;
+        background-color: #EAEFF1;
+        color: #192635;
+        font-weight: 900;
+        margin-bottom: 0;
+       
+     }
+    a{
+        color: #0EA5E9;
+        font-size: 0.8rem;
+        margin-bottom: 0.5rem;
+    }
+  
+    a:visited{
+        color: #0EA5E9;
+        opacity: 0.8;
+    }
+.alternative{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 0.7rem;
+    margin-bottom: 0.5rem;
+  
+}
+.alternative::after, .alternative::before{
+    content: "";
+    width: 100px;
+    height: 1px;
+    background-color: #EAEFF1;
+      opacity: 0.8;
+}
+.fa{
+    color: #a4bdca;
+
+}
+        /* #192635 */

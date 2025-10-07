@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>EduGrade Pro</title>
+    <style>
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 0.5rem;
+        }
+
+        .container {
+            overflow-y: auto;
+        }
+
+        section {
+            max-height: 90%;
+            overflow-y: auto;
+
+        }
+
+        section::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <article>
+        <div class="container">
+            <section class="log_in">
+                <div> <i class="fa-solid fa-graduation-cap"></i></div>
+                <div>
+                    <div class="header">
+                        <h2>Registration Form</h2>
+
+                    </div>
+                    <form action="" id="registration">
+                        <label for="firstname">First Name</label>
+                        <input type="text" id="firstname" placeholder="Enter your First Name">
+
+                        <label for="lastname">Last Name</label>
+                        <input type="text" id="lastname" placeholder="Enter your Last Name">
+
+                        <label for="create_password">Create Password</label>
+                        <div class="password_div">
+                            <input type="password" id="create_password" placeholder="Enter your password">
+                            <i class="fa fa-eye" onclick="togglePasswordVisibility()"></i>
+                        </div>
+
+                        <label for="confirm_password">Confirm Password</label>
+                        <div class="password_div">
+                            <input type="password" id="confirm_password" placeholder="Confirm your password" style="margin-bottom: 1rem;">
+                            <i class="fa fa-eye" onclick="togglePasswordVisibility()"></i>
+                        </div>
+                        <p id="passwordError" style="color: red; font-size: 10px;"></p>
+                        <label>Register as:</label>
+                        <div>
+                            <div style="margin-bottom: 0.2rem;">
+                                <input type="radio" name="type" id="registration_type_student" value="Student">
+                                <label for="registration_type_student">Student</label>
+                            </div>
+                            <div style="margin-bottom: 0.2rem;">
+                                <input type="radio" name="type" id="registration_type_teacher" value="Teacher">
+                                <label for="registration_type_teacher">Teacher</label>
+                            </div>
+                        </div>
+ <p id="registrationType" style="color: red; font-size: 10px;"></p>
+                        <label for="course">Select Course(s):</label>
+                        <div>
+                            <!-- put value on inputs (not labels) -->
+                            <div style="margin-bottom: 0.2rem;">
+                                <input type="checkbox" name="course" id="course_english" value="English">
+                                <label for="course_english">English</label>
+                            </div>
+                            <div style="margin-bottom: 0.2rem;">
+                                <input type="checkbox" name="course" id="course_mathematics" value="Mathematics">
+                                <label for="course_mathematics">Mathematics</label>
+                            </div>
+                            <div style="margin-bottom: 0.2rem;">
+                                <input type="checkbox" name="course" id="course_science" value="Science">
+                                <label for="course_science">Science</label>
+                            </div>
+                            <div style="margin-bottom: 0.2rem;">
+
+                                <input type="checkbox" name="course" id="course_physical_education"
+                                    value="Physical Education">
+                                <label for="course_physical_education">Physical Education</label>
+                            </div>
+                            <div style="margin-bottom: 0.5rem;">
+                                <input type="checkbox" name="course" id="course_history" value="History">
+                                <label for="course_history">History</label>
+                            </div>
+                        </div>
+<p id="checkType" style="color: red;"></p>
+                        <input type="submit" value="Register">
+                    </form>
+                    <div class="anchor_container">
+                        <p id="success" style="color: green;"></p>
+                        <a href="/index.html">Back to Login</a>
+                    </div>
+
+                </div>
+            </section>
+    </article>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>EduGrade Pro</title>
+</head>
+
+<body>
+    <article>
+        <div class="container">
+            <section class="log_in">
+                <div> <i class="fa-solid fa-graduation-cap"></i></div>
+                <div>
+               <div class="header">
+                    <h2>Student Login</h2>
+                    <p>Access your student's portal.</p>
+                </div>
+                <form action="" id="studentLoginForm">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" placeholder="Enter your username">
+                        <label for="password">Password</label>
+                        <div class="password_div"><input type="password" placeholder="Enter your password" id="password"><i
+                                class="fa fa-eye" onclick="togglePasswordVisibility()"></i></div>
+                        <input type="submit" value="Login">
+                           <p id="loginMessage" style="color: red; font-size: 12px;"></p>
+                    </form>
+                    <div class="anchor_container">
+                <a href="reset/studentReset.html">Forgot Password?</a></div>
+                  <div class="alternative">
+                
+                <p>OR</p>
+                </div>  
+                <div class="anchor_container"><input type="button" value="Login as Teacher" id="teacher_login"></div>
+        </div>
+        </section>
+    </article>
+    <script src="student_script.js"></script>
+</body>
+
+</html>

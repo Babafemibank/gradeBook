@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>EduGrade Pro</title>
+</head>
+
+<body>
+    <article>
+        <div class="container">
+            <section class="log_in">
+                <div> <i class="fa-solid fa-graduation-cap"></i></div>
+                <div>
+               <div class="header">
+                    <h2>Reset Password</h2>
+
+                </div>
+                <form action="" id="teacherReset">
+                       <input type="text" placeholder="Enter your username" id="username">
+                        <div class="password_div"><input type="password" placeholder="Set new password" id="newPassword" ><i
+                                class="fa fa-eye" onclick="togglePasswordVisibility()"></i></div>
+                                <div class="password_div"><input type="password" id="confirmPassword"placeholder="confirm new password" ><i
+                                class="fa fa-eye" onclick="togglePasswordVisibility()"></i></div>
+                        <input type="submit" >
+                         <p id="message" style="color: red; font-size: 10px;"></p>
+                    </form>
+                    <div class="anchor_container">
+                <a href="/index.html">Back to Login</a></div>
+                
+        </div>
+        </section>
+    </article>
+
+    <script src="teacherReset.js"></script>
+</body>
+
+</html>
